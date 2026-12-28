@@ -7,8 +7,7 @@
   "scripts": {
     "start": "node agent-server.js",
     "bridge": "node millis-api-bridge.js",
-    "dev": "node --watch agent-server.js",
-    "seed": "node agent-seed-data.js"
+    "dev": "node --watch agent-server.js"
   },
   "keywords": ["mcp", "mongodb", "millis", "voice-agent", "ai", "prompts"],
   "author": "",
